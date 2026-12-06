@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Website heading and navigation -->
+    <header>
+        <h1>Gaming Hub</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Introduction -->
+    <section id="home" class="welcome">
+        <h2>Welcome to Gaming Hub!</h2>
+        <p>Find and explore different video games. Search for a game or browse the list below.</p>
+    </section>
+
+    <!-- Search and game filters -->
+    <main id="games">
+        <h2>Explore Games</h2>
+
+        <div class="search-area">
+            <input type="text" id="searchInput" placeholder="Search for a game...">
+
+            <select id="genreFilter">
+                <option value="all">All Genres</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="RPG">RPG</option>
+                <option value="Shooter">Shooter</option>
+                <option value="Strategy">Strategy</option>
+                <option value="Simulation">Simulation</option>
+            </select>
+
+            <button id="searchButton">Search</button>
+        </div>
+
+        <p id="gameCount"></p>
+
+        <!-- JavaScript adds the game cards here -->
+        <div id="gameList" class="game-list"></div>
+        <p id="noResults" hidden>No games found. Try another search.</p>
+    </main>
+
+    <!-- About the website -->
+    <section id="about" class="about">
+        <h2>About Gaming Hub</h2>
+        <p>Gaming Hub is a website that helps people discover video games. Users can search for games, look through different genres, and learn more about each game.</p>
+    </section>
+
+    <footer>
+        <p>Gaming Hub - 2026</p>
+    </footer>
+
+    <!-- Game information popup -->
+    <div id="gameDetails" class="popup" hidden>
+        <div class="popup-content">
+            <button id="closeButton" class="close-button">X</button>
+            <h2 id="detailTitle"></h2>
+            <p id="detailGenre"></p>
+            <p id="detailDescription"></p>
+        </div>
+    </div>
+
+</body>
+</html>
